@@ -1,28 +1,28 @@
 class Opengh < Formula
   desc "Familiar terminal interface for GitHub"
   homepage "https://github.com/leohenon/opengh"
-  version "0.0.3"
+  version "0.0.4"
   license "MIT"
 
   depends_on "gh"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/leohenon/opengh/releases/download/v0.0.3/opengh-darwin-arm64.tar.gz"
-      sha256 "89df1c2e8c5ba7322aa718900ae5c363dd4d955b90deb7edfc1f0636fc52bab2"
+      url "https://github.com/leohenon/opengh/releases/download/v0.0.4/opengh-darwin-arm64.tar.gz"
+      sha256 "5c5a21738682919b2f7e54a6f9a744c201a5b2f3a345d2b55481c95b5839885a"
     else
-      url "https://github.com/leohenon/opengh/releases/download/v0.0.3/opengh-darwin-x64.tar.gz"
-      sha256 "3cdcecf5b898dff69d5ed01ec3f4671f6c17913edda2b536846572a8652de587"
+      url "https://github.com/leohenon/opengh/releases/download/v0.0.4/opengh-darwin-x64.tar.gz"
+      sha256 "e5c39e51ecd38845f3599693d944b4117531b0abf2baa4ecadd4c7d76af00063"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/leohenon/opengh/releases/download/v0.0.3/opengh-linux-arm64.tar.gz"
-      sha256 "c271379d22456756cd01f3c8f9a8bc65214060f936693ef8365518070876159b"
+      url "https://github.com/leohenon/opengh/releases/download/v0.0.4/opengh-linux-arm64.tar.gz"
+      sha256 "1720d985dea64f4aac50479c718ca544876dee5021b41d13101b673d0c4a3915"
     else
-      url "https://github.com/leohenon/opengh/releases/download/v0.0.3/opengh-linux-x64.tar.gz"
-      sha256 "d0a18d75dc2d187fa326ceebdaa8d880a15852bb9e7e5f7ae52853172ed1c481"
+      url "https://github.com/leohenon/opengh/releases/download/v0.0.4/opengh-linux-x64.tar.gz"
+      sha256 "63582248ff64e312047956ad76a15b93310acdf07cd0f9d797d2c48dbf4650f2"
     end
   end
 
